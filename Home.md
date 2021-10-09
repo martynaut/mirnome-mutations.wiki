@@ -1,4 +1,4 @@
-Welcome to the wiki of mirnome-mutations - a tool to annotate mutations found in miRNA genes.
+Welcome to the wiki pages for **miRMut** - a tool to annotate mutations found in miRNA genes.
 
 
 GA TBD
