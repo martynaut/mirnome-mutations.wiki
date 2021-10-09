@@ -1,4 +1,4 @@
-Instructions presented below were tested on Ubuntu (version TBD) and MacOS (version TBD).
+Instructions presented below were tested on Ubuntu (version TBD) and MacOS (version Big Sur).
 
 1. Open a terminal and navigate to chosen directory where you want to download the repository.
 
@@ -12,7 +12,7 @@ You will need to have already set up ssh connection. To do that please refer to 
 
 `cd mirnome-mutations`
 
-4. Install required libraries (please note that we recommend using Python 3.8 and we recommend using virtual environment - [conda](https://conda.io/projects/conda/en/latest/user-guide/concepts/environments.html#virtual-environments) can be used to create a virtual environment with specific Python version). 
+4. Install required libraries (please note that we recommend using Python 3.8 or Python 3.7 and we recommend using virtual environment. For example you can use [conda](https://conda.io/projects/conda/en/latest/user-guide/concepts/environments.html#virtual-environments) to create a virtual environment with specific Python version). 
 
 `pip install -r requirements.txt`
 
