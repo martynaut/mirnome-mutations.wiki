@@ -1,8 +1,6 @@
 Welcome to the wiki pages for **miRMut** - a tool to annotate mutations found in miRNA genes.
 
-
-GA TBD
-
+<img src="https://github.com/martynaut/mirnome-mutations/blob/master/starprotocols_GA_2.jpeg" width="500">
 
 **Authors:**
 
@@ -13,11 +11,11 @@ Institute of Bioorganic Chemistry, Polish Academy of Sciences, Noskowskiego 12/1
 
 **Citations:**
 
-Code and execution:
+* Code and execution:
 
 [ref TBD]
 
-Results of the analysis of TCGA data with the usage of the miRMut scripts:
+* Results of the analysis of TCGA data with the usage of the miRMut scripts:
 
 Pan-cancer analysis of somatic mutations in miRNA genes
 
